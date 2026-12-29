@@ -88,6 +88,14 @@ html.es div[lang-es],html.es p[lang-es],html.es h1[lang-es],html.es h2[lang-es]{
 .bar-row .n{width:18px;text-align:right;font-weight:700;color:var(--navy)}
 .bar-track{flex:1;height:9px;background:#F0E9D8;border-radius:99px;overflow:hidden}
 .bar-fill{height:100%;background:var(--amber);border-radius:99px}
+
+.news-status{display:inline-block;max-width:100%;box-sizing:border-box;line-height:1.45;background:var(--cream-l);border:1px solid var(--line);border-radius:99px;padding:7px 16px;font-size:14px;color:var(--mut);margin-bottom:18px}
+.news-status b{color:var(--navy)}
+.news-list{display:grid;gap:14px}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.news-date{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--amber-d);margin-bottom:6px}
+.news-item b{color:var(--navy);font-size:17px}
+.news-item p{margin:6px 0 0;color:var(--mut);line-height:1.55;font-size:15px}
 @media (max-width:760px){.stats-grid{grid-template-columns:1fr}}
 @media (max-width:760px){
   .hero-grid{grid-template-columns:1fr;gap:8px}
@@ -206,6 +214,26 @@ html.es div[lang-es],html.es p[lang-es],html.es h1[lang-es],html.es h2[lang-es]{
       <div class="iface iA"><b><span lang-en>Warm Bookshelf</span><span lang-es>Estantería cálida</span></b><span lang-en>Cream and wood, like home.</span><span lang-es>Crema y madera, como en casa.</span></div>
       <div class="iface iB"><b><span lang-en>Modern Minimal</span><span lang-es>Minimalista moderna</span></b><span lang-en>Clean, fast, to the point.</span><span lang-es>Limpia, rápida, al grano.</span></div>
       <div class="iface iC"><b><span lang-en>Night Library</span><span lang-es>Biblioteca nocturna</span></b><span lang-en>Navy and amber, by lamplight.</span><span lang-es>Azul y ámbar, a la luz de la lámpara.</span></div>
+    </div>
+  </section>
+
+  <section id="news">
+    <h2 lang-en>Latest news</h2>
+    <h2 lang-es>Últimas noticias</h2>
+    <div class="news-status"><span lang-en><b>Status:</b> closed testing on Google Play · Updated December 28, 2026</span><span lang-es><b>Estado:</b> prueba cerrada en Google Play · Actualizado el 28 de diciembre de 2026</span></div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="news-date"><span lang-en>December 28, 2026</span><span lang-es>28 de diciembre de 2026</span></div>
+        <b><span lang-en>Version 0.71: a roadmap inside the app</span><span lang-es>Versión 0.71: la hoja de ruta dentro de la app</span></b>
+        <p lang-en>The newest internal build adds a roadmap screen, styled for each of the three interfaces, where testers can see what's coming next and send ideas and votes by email. Closed testing continues with 30 testers while we polish the public release.</p>
+        <p lang-es>La compilación interna más reciente añade una pantalla de hoja de ruta, con el estilo de cada una de las tres interfaces, donde los testers pueden ver qué viene y enviar ideas y votos por correo. La prueba cerrada continúa con 30 testers mientras pulimos el lanzamiento público.</p>
+      </article>
+      <article class="news-item">
+        <div class="news-date"><span lang-en>December 15, 2026</span><span lang-es>15 de diciembre de 2026</span></div>
+        <b><span lang-en>Closed testing begins — and this website goes live</span><span lang-es>Empieza la prueba cerrada y nace esta web</span></b>
+        <p lang-en>Libranta entered closed testing on Google Play and librantabooks.com went public, with real numbers from a real 660-book library.</p>
+        <p lang-es>Libranta entró en prueba cerrada en Google Play y librantabooks.com se hizo pública, con números reales de una biblioteca real de 660 libros.</p>
+      </article>
     </div>
   </section>
 </main>
